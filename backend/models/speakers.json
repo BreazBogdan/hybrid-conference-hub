@@ -1,0 +1,33 @@
+[
+  {
+    "id": "speaker_1",
+    "name": "Breaz Bogdan",
+    "bio": "Senior Frontend Engineer with 10+ years of experience",
+    "photo": "https://i.pravatar.cc/150?img=1"
+  },
+  {
+    "id": "speaker_2",
+    "name": "Iovu Cristian",
+    "bio": "AI Researcher and Machine Learning Expert",
+    "photo": "https://i.pravatar.cc/150?img=2"
+  },
+  {
+    "id": "speaker_3",
+    "name": "Vlad Nechita",
+    "bio": "Backend Architect specializing in distributed systems",
+    "photo": "https://i.pravatar.cc/150?img=3"
+  },
+  {
+    "id": "speaker_4",
+    "name": "Radu Ghioc",
+    "bio": "UX/UI Designer and Design Systems Lead",
+    "photo": "https://i.pravatar.cc/150?img=4"
+  },
+  {
+    "id": "speaker_5",
+    "name": "Kis Raul",
+    "bio": "DevOps Engineer and Cloud Infrastructure Specialist",
+    "photo": "https://i.pravatar.cc/150?img=5"
+  }
+]
+

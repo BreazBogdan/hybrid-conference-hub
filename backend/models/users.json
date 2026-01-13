@@ -1,0 +1,66 @@
+[
+  {
+    "id": "user_1",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "password_hash": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "role": "participant",
+    "interests": [
+      "Technology",
+      "AI",
+      "Web Development"
+    ]
+  },
+  {
+    "id": "user_2",
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "password_hash": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "role": "organizer",
+    "interests": [
+      "Event Management",
+      "Networking"
+    ]
+  },
+  {
+    "id": "user_3",
+    "name": "Dr. Alex Johnson",
+    "email": "alex@example.com",
+    "password_hash": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "role": "speaker",
+    "interests": [
+      "Technology",
+      "AI",
+      "Machine Learning"
+    ]
+  },
+  {
+    "id": "user_1765210715785",
+    "name": "bogu",
+    "email": "bogdan.breaz@gmail.com",
+    "password_hash": "$2a$10$sQqHmdygyyManKIprocgqejNTSYI8xMM.KOrUP9Stblsx62aOblYS",
+    "role": "participant",
+    "interests": [
+      "Technology",
+      "Web Development"
+    ]
+  },
+  {
+    "id": "user_1768248408576",
+    "name": "Bogdan Breaz",
+    "email": "bogdan2.breaz@gmail.com",
+    "password_hash": "$2a$10$8jdgbnICrSL3VY6lpdOMTeV8pS85Az51ls93kHaLVefG87w4dCqB.",
+    "role": "organizer",
+    "interests": []
+  },
+  {
+    "id": "user_1768248454672",
+    "name": "Rares Breaz",
+    "email": "rares.breaz@gmail.com",
+    "password_hash": "$2a$10$PBC5gFoUSMSHeGuFwY3TueDWlHKF52NRjPS8RV0CCJ/2Eik7v9w9u",
+    "role": "organizer",
+    "interests": [
+      "Technology"
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "feedback_1",
+    "user_id": "user_1",
+    "session_id": "session_1",
+    "rating": 5,
+    "comment": "Great session! Very informative.",
+    "timestamp": "2024-12-15T10:35:00.000Z"
+  },
+  {
+    "id": "feedback_2",
+    "user_id": "user_1",
+    "session_id": "session_2",
+    "rating": 4,
+    "comment": "Good overview of AI applications.",
+    "timestamp": "2024-12-15T12:35:00.000Z"
+  },
+  {
+    "id": "f882f7ca-4878-4039-9ad1-cdbb0fd4f0c4",
+    "user_id": "user_1768248454672",
+    "session_id": "session_1768253460704_o7hxrg8br",
+    "rating": 4,
+    "comment": "bun bun",
+    "timestamp": "2026-01-12T21:31:43.322Z"
+  },
+  {
+    "id": "a182c1a9-3b4d-425a-b060-bed3911e8aef",
+    "user_id": "user_1768248454672",
+    "session_id": "session_1768253460704_o7hxrg8br",
+    "rating": 5,
+    "comment": "decent",
+    "timestamp": "2026-01-12T21:31:50.260Z"
+  },
+  {
+    "id": "b47278a0-5a89-43c3-9c36-2bdddd1d5472",
+    "user_id": "user_1768248454672",
+    "session_id": "session_1768253460704_o7hxrg8br",
+    "rating": 3,
+    "comment": "sefu",
+    "timestamp": "2026-01-12T21:31:55.809Z"
+  }
+]

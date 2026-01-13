@@ -1,0 +1,20 @@
+[
+  {
+    "id": "c4eccc98-803c-4da2-ae4b-4c81971a896e",
+    "fromUserId": "user_1768248454672",
+    "fromUserName": "Rares Breaz",
+    "toUserId": "user_1765210715785",
+    "message": "salut bogule",
+    "timestamp": "2026-01-13T08:22:43.797Z",
+    "read": true
+  },
+  {
+    "id": "a47735e1-b348-4f82-a2f2-1a600d78ecfe",
+    "fromUserId": "user_1765210715785",
+    "fromUserName": "bogu",
+    "toUserId": "user_1768248454672",
+    "message": "salutare sefu",
+    "timestamp": "2026-01-13T08:23:04.890Z",
+    "read": false
+  }
+]

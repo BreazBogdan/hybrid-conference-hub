@@ -1,0 +1,31 @@
+[
+  {
+    "id": "material_1",
+    "session_id": "session_1",
+    "title": "React 19 Slides",
+    "url": "https://example.com/slides/react19.pdf",
+    "type": "slides"
+  },
+  {
+    "id": "material_2",
+    "session_id": "session_1",
+    "title": "Code Examples",
+    "url": "https://example.com/code/react19-examples.zip",
+    "type": "code"
+  },
+  {
+    "id": "material_3",
+    "session_id": "session_2",
+    "title": "AI Applications Presentation",
+    "url": "https://example.com/slides/ai-apps.pdf",
+    "type": "slides"
+  },
+  {
+    "id": "material_4",
+    "session_id": "session_3",
+    "title": "Backend Architecture Diagrams",
+    "url": "https://example.com/docs/backend-arch.pdf",
+    "type": "documentation"
+  }
+]
+

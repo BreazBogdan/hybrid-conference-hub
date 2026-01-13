@@ -1,0 +1,36 @@
+[
+  {
+    "id": "a4272b34-1e42-45b2-a914-6a7b84947a35",
+    "title": "Program",
+    "message": "Urmeaza sa se modifice programul",
+    "target": "role:participant",
+    "sentBy": "rares.breaz@gmail.com",
+    "sentById": "user_1768248454672",
+    "timestamp": "2026-01-12T22:22:50.437Z",
+    "status": "delivered"
+  },
+  {
+    "id": "bd937da3-7b78-43ce-8da4-42a1a4fc062a",
+    "title": "New Connection Request",
+    "message": "bogu wants to connect with you",
+    "target": "user:user_1768248454672",
+    "sentBy": "bogu",
+    "sentById": "user_1765210715785",
+    "timestamp": "2026-01-13T08:22:18.429Z",
+    "status": "delivered",
+    "type": "connection_request",
+    "connectionId": "4af888ad-9579-4c8c-a1cc-9b3293211ab2"
+  },
+  {
+    "id": "06604a45-d1ec-4a4a-9a56-2ae1a7606b17",
+    "title": "Connection Accepted",
+    "message": "Rares Breaz accepted your connection request",
+    "target": "user:user_1765210715785",
+    "sentBy": "Rares Breaz",
+    "sentById": "user_1768248454672",
+    "timestamp": "2026-01-13T08:22:37.018Z",
+    "status": "delivered",
+    "type": "connection_accepted",
+    "connectionId": "4af888ad-9579-4c8c-a1cc-9b3293211ab2"
+  }
+]
